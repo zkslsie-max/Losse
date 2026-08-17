@@ -1,0 +1,8 @@
+pyTelegramBotAPI==4.26.0
+telethon>=1.36.0
+yt-dlp>=2024.8.6
+aiohttp>=3.9.5
+python-dotenv==1.0.1
+tgcrypto>=1.2.5
+pyrogram>=2.0.106
+requests>=2.31.0
